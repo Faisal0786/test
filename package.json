@@ -1,0 +1,7 @@
+{
+  "name": "streamhub-es5-proxy",
+  "version": "1.0.0",
+  "dependencies": {
+    "@babel/standalone": "^7.26.0"
+  }
+}
